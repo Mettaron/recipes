@@ -1,0 +1,18 @@
+# Events between Laba services through the message broker (laba_rabbitmq of Laba/Traefik): a transactional outbox to
+# publish, an idempotent inbox to follow. Needs symfony/amqp-messenger and the PHP extension amqp.
+laba_event:
+    # transport:
+    #     dsn: '%env(EVENTS_TRANSPORT_DSN)%'
+    # The exchanges this service publishes to (EventOutbox::record() in the transaction of the change); the worker
+    # consumes scheduler_laba_event_outbox, the relay.
+    # outbox:
+    #     exchanges: [profile.events]
+    # The exchanges this service follows, by a queue of its own; the worker consumes laba_event.<exchange>.
+    # inbox:
+    #     subscriptions:
+    #         profile.events: { queue: <service>.profile_events, binding_keys: ['profile.*'] }
+
+when@test:
+    laba_event:
+        transport:
+            dsn: 'in-memory://'

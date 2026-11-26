@@ -1,0 +1,11 @@
+{
+    "bundles": {
+        "Laba\\EventBundle\\LabaEventBundle": ["all"]
+    },
+    "copy-from-recipe": {
+        "config/": "%CONFIG_DIR%/"
+    },
+    "env": {
+        "EVENTS_TRANSPORT_DSN": "amqp://laba:laba@laba_rabbitmq:5672/%2f"
+    }
+}
