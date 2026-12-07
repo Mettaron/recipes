@@ -1,0 +1,12 @@
+{
+    "bundles": {
+        "Laba\\PaymentClient\\LabaPaymentClientBundle": ["all"]
+    },
+    "copy-from-recipe": {
+        "config/": "%CONFIG_DIR%/"
+    },
+    "env": {
+        "PAYMENT_API_URL": "https://payment.example.com/api",
+        "PAYMENT_API_KEY": ""
+    }
+}

@@ -1,0 +1,5 @@
+laba_client:
+    clients:
+        payment:
+            base_url: '%env(PAYMENT_API_URL)%'
+            api_key: '%env(PAYMENT_API_KEY)%'
